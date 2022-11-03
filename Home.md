@@ -28,3 +28,12 @@ Section 3 provides a walkthrough of how to set up your own BACE application.
 
 [[4—Qualtrics Integration and Custom Queries]] walks through setting up a survey in Qualtrics that queries your BACE application. 
 
+## References
+
+### Methodology
+
+Drake, Payró, Thakral, and Tô (2022): Bayesian Adaptive Choice Experiments.
+
+### Applications
+
+Drake, Thakral, and Tô (2022): Wage Differentials and the Price of Workplace Flexibility.
