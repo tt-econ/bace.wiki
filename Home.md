@@ -3,7 +3,7 @@
 *Acknowledgment: Support from NSF grants SES-2149414 and SES-2149371 is gratefully acknowledged.*
 
 <p align="center">
-  <img src="/misc/bace_logo.png" width="420">
+  <img src="https://github.com/tt-econ/bace/blob/main/misc/bace_logo.png" width="720">
 </p>
 
 Reference: Bayesian Adaptive Choice Experiments, 2023 (Drake, Payró, Thakral, and Tô).
@@ -14,7 +14,7 @@ This package helps researchers implement and run their own Bayesian Adaptive Cho
 
 At each stage, BACE selects the maximally informative question according to the mutual information criterion. This question is shown to a survey respondent. Based on the respondent's answer, the posterior likelihood of the individual's preference parameters is updated using Bayes' rule and Monte Carlo techniques. After incorporating this new information, the next question is chosen, and the process repeats.
 
-![BACE steps](/misc/bace_steps.png)
+![BACE steps](https://github.com/tt-econ/bace/blob/main/misc/bace_steps.png)
 
 Computing the most informative question in real-time is computationally intensive. BACE helps you set up a back-end server to handle computation remotely, allowing BACE to handle many questions and respondents at once and scale to situations where respondents may have poor computing resources. You can then set up your favorite front-end survey interface (e.g., Qualtrics, SurveyMonkey, or SurveyCTO) to query your BACE application, display designs to survey respondents, and record individuals' responses.
 
