@@ -122,3 +122,13 @@ The above steps start up an application using the provided template in this repo
 You will then make changes to your application based on your specific choice experiment. Further instructions are in [[2. Set Up Your BACE Application]].
 
 After making changes to your application locally, you need to deploy these changes so that your API is updated. To update your application, run `sam build` and then run `sam deploy`. (You only need to run `sam deploy --guided` when you are creating the initial application.)
+
+***
+We welcome any comments about the [Wiki](https://github.com/tt-econ/bace/wiki), the [package](https://github.com/tt-econ/bace/), or interests in contributing to further [develop the package](https://github.com/tt-econ/bace/wiki/5c.-Development-Roadmap). Please contact:
+
+Marshall Drake ([mhdrake@bu.edu](mailto:mhdrake@bu.edu))
+[Linh Tô](https://linh.to/) ([linhto@bu.edu](mailto:linhto@bu.edu))
+[Neil Thakral](https://neilthakral.github.io/) ([neil_thakral@brown.edu](mailto:neil_thakral@brown.edu))
+[Fernando Payró](https://sites.google.com/site/ferpayrochew/home) ([fernando.payro@bse.eu](mailto:fernando.payro@bse.eu))
+
+Please also contact us if you use BACE to be listed in the List of Applications.
