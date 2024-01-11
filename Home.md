@@ -31,10 +31,11 @@ The [Wiki](https://github.com/tt-econ/bace/wiki) covers the following sections:
 ## Requirements
 
 1. Install [Python 3.9 or greater](https://www.python.org/downloads/).
-2. Complete the [AWS Serverless Application Model (SAM) Prerequisites](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/prerequisites.html). 
-The goal here is to create a user with permission to your account, either through IAM Identity Center (AWS' recommended approach) or IAM (old approach). In the recommended approach, the user does not need an Access Key and Secret Key and will use SSO to authenticate. The AWS instructions here may be confusing, but if you can get the [tutorial for deploying a Hello World application](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html) to work, you have completed these prerequisites.
-3. Install the [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html). This page has instructions for Linux, macOS, and Windows distributions.
-4. [Install Docker to use with AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html).
+2. Install the [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html). This page has instructions for Linux, macOS, and Windows distributions.
+3. [Install Docker to use with AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html).
+4. Complete the [AWS Serverless Application Model (SAM) Prerequisites](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/prerequisites.html). 
+The goal here is to create an AWS account (if you have not had one), and a user with permissions to your account, either through IAM Identity Center (AWS' recommended approach) or IAM (old approach). In the recommended approach, the user does not need an Access Key and Secret Key and will use SSO to authenticate. The AWS instructions here may be confusing. 
+If you can get the [tutorial for deploying a Hello World application](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html) to work, you have completed these prerequisites.
 
 ### Install Python Requirements (Local Testing)
 
