@@ -34,8 +34,10 @@ The [Wiki](https://github.com/tt-econ/bace/wiki) covers the following sections:
 2. Install the [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html). This page has instructions for Linux, macOS, and Windows distributions.
 3. [Install Docker to use with AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html).
 4. Complete the [AWS Serverless Application Model (SAM) Prerequisites](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/prerequisites.html). 
-The goal here is to create an AWS account (if you have not had one), and a user with permissions to your account, either through IAM Identity Center (AWS' recommended approach) or IAM (old approach). The user's credentials should be available for AWS SAM CLI. In the recommended approach, the user does not need an Access Key and Secret Key and will use SSO (Single Sign-On) to authenticate. The AWS instructions here may be confusing because of the different possible approaches that are not interconnected and may subject to changes (for example, the recommended IAM Identity Center is newer). 
-If you can get the [tutorial for deploying a Hello World application](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html) to work, you have completed these prerequisites.
+- The goal here is to create an AWS account (if you have not had one), and a user with permissions to your account, either through IAM Identity Center (AWS' recommended approach) or IAM (old approach). 
+- The user's credentials should be available for AWS SAM CLI. 
+- In the recommended approach (through IAM Identity Center), the user does not need an Access Key and Secret Key and will use SSO (Single Sign-On) to authenticate. The AWS instructions here may be confusing because of the different possible approaches that are not interconnected and may subject to changes (for example, the recommended IAM Identity Center is newer). 
+- If you can get the [tutorial for deploying a Hello World application](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-getting-started-hello-world.html) to work, you have completed these prerequisites.
 
 ### Install Python Requirements (Local Testing)
 
